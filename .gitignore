@@ -1,0 +1,6 @@
+node_modules/
+.output/
+output/
+*.tar.gz
+.DS_Store
+u-moni-craft-out-of-office-out-of-patience-39d14d91-kit/
